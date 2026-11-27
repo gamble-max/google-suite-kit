@@ -1,0 +1,15 @@
+dist/
+node_modules/
+.venv/
+.toolchains/
+.gradle*
+.env
+.env.*
+*client_secret*.json
+credentials*
+token.json
+auth.json
+*.pem
+*.key
+.DS_Store
+Thumbs.db
